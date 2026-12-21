@@ -1,5 +1,9 @@
-﻿fastapienv/
+.venv/
 __pycache__/
 *.pyc
+.pytest_cache/
 .env
+*.db
+models/*.joblib
+.ipynb_checkpoints/
 .vscode/
